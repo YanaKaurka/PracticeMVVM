@@ -10,6 +10,8 @@
         <conv:IsActiveToTextConverter  x:Key="IsActiveToText"/>
         <conv:PercentToWidthConverter  x:Key="PercentToWidth"/>
 
+        
+        
         <DataTemplate DataType="{x:Type vm:HabitListViewModel}">
             <views:HabitListView/>
         </DataTemplate>
