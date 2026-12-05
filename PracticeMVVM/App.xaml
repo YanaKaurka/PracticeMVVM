@@ -1,0 +1,23 @@
+﻿<Application x:Class="PracticeMVVM.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:PracticeMVVM.ViewModels"
+             xmlns:conv="clr-namespace:PracticeMVVM.Converters"
+             xmlns:views="clr-namespace:PracticeMVVM.Views">
+    <Application.Resources>
+        <conv:ProgressToBrushConverter x:Key="ProgressToBrush"/>
+        <conv:BoolToStatusConverter    x:Key="BoolToStatus"/>
+        <conv:IsActiveToTextConverter  x:Key="IsActiveToText"/>
+        <conv:PercentToWidthConverter  x:Key="PercentToWidth"/>
+
+        <DataTemplate DataType="{x:Type vm:HabitListViewModel}">
+            <views:HabitListView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:HabitEditViewModel}">
+            <views:HabitEditView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:HabitDashboardViewModel}">
+            <views:HabitDashboardView/>
+        </DataTemplate>
+    </Application.Resources>
+</Application>
