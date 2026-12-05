@@ -14,9 +14,6 @@ using System.Windows.Shapes;
 
 namespace PracticeMVVM.Views;
 
-/// <summary>
-/// Логика взаимодействия для HabitEditView.xaml
-/// </summary>
 public partial class HabitEditView : UserControl
 {
     public HabitEditView() => InitializeComponent();

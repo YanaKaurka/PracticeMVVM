@@ -21,7 +21,6 @@
                 <DataGridTextColumn Header="Цель (дн.)" Binding="{Binding TargetDays}" Width="90"/>
                 <DataGridTextColumn Header="Серия" Binding="{Binding CurrentStreak}" Width="70"/>
 
-                <!-- Прогресс: текст + цветной мини-бар -->
                 <DataGridTemplateColumn Header="Прогресс" Width="180">
                     <DataGridTemplateColumn.CellTemplate>
                         <DataTemplate>

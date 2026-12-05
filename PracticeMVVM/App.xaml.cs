@@ -5,9 +5,6 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace PracticeMVVM;
 
-/// <summary>
-/// Interaction logic for App.xaml
-/// </summary>
 public partial class App : Application
 {
     public static ServiceProvider Services { get; private set; } = null!;

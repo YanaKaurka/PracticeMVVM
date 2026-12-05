@@ -14,9 +14,6 @@ using System.Windows.Shapes;
 
 namespace PracticeMVVM.Views;
 
-/// <summary>
-/// Логика взаимодействия для HabitDashboardView.xaml
-/// </summary>
 public partial class HabitDashboardView : UserControl
 {
     public HabitDashboardView() => InitializeComponent();
